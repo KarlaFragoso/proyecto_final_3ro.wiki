@@ -1,5 +1,5 @@
 # Indice: 
-1.   Código de Ética
+1.       Código de Ética
 1.       Introducción
 1.       Antecedentes
 1.       Marco Jurídico
